@@ -1,0 +1,68 @@
+{% extends "plantilla_base.html" %}
+
+{% block title %}Inicio de Sesión{% endblock %}
+
+{% block contenido %}
+<div class="container d-flex justify-content-center mt-5">
+
+  <form method="post" action="{% url 'login' %}" class="w-100" style="max-width: 400px;">
+    {% csrf_token %}
+
+    <div class="card border-secondary shadow-sm">
+      <div class="card-header text-center fw-bold">
+        Inicio de Sesión
+      </div>
+
+      <div class="card-body">
+
+        <div class="mb-3">
+          <label for="username" class="form-label">
+            Nombre de Usuario
+          </label>
+          <input
+            type="text"
+            id="username"
+            name="username"
+            class="form-control"
+            required
+            autofocus
+          />
+        </div>
+
+        <div class="mb-3">
+          <label for="password" class="form-label">
+            Contraseña
+          </label>
+          <input
+            type="password"
+            id="password"
+            name="password"
+            class="form-control"
+            required
+          />
+        </div>
+
+        {% if form.errors %}
+          <div class="alert alert-danger text-center">
+            Usuario o contraseña incorrectos.
+          </div>
+        {% endif %}
+
+        <div class="d-grid">
+          <button type="submit" class="btn btn-dark">
+            Ingresar
+          </button>
+        </div>
+
+      </div>
+
+      <div class="card-footer text-center">
+        <a href="{% url 'password_reset' %}" class="text-decoration-none">
+          ¿Olvidaste tu contraseña?
+        </a>
+      </div>
+    </div>
+
+  </form>
+</div>
+{% endblock %}

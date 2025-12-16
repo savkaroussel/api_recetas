@@ -1,0 +1,147 @@
+
+body {
+    background-color: #f4f6f8;
+    font-family: 'Segoe UI', Tahoma, sans-serif;
+    color: #343a40;
+}
+
+
+.navbar {
+    border-bottom: 3px solid #dc3545;
+}
+
+.navbar-brand {
+    font-size: 1.4rem;
+    letter-spacing: 0.5px;
+}
+
+.nav-link {
+    transition: color 0.2s ease-in-out;
+}
+
+.nav-link:hover {
+    color: #ffc107 !important;
+}
+
+
+main.container {
+    max-width: 1200px;
+}
+
+h1 {
+    font-weight: 700;
+    margin-bottom: 0.3rem;
+}
+
+h1::after {
+    content: "";
+    display: block;
+    width: 80px;
+    height: 4px;
+    background-color: #dc3545;
+    margin: 0.5rem auto;
+    border-radius: 2px;
+}
+
+p.text-muted {
+    font-size: 0.95rem;
+}
+
+
+.card {
+  background-color: #ffffff !important;
+  border-radius: 16px;
+  border: 2px solid #e5e5e5;   
+  padding: 20px;
+
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.12);
+  transition: all 0.3s ease;
+}
+
+
+.card:hover {
+  border-color: #ffb703;       /* color acento */
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.22);
+  transform: translateY(-6px);
+}
+
+
+
+.card-header {
+    background-color: #ffff;
+    border-bottom: none;
+    font-size: 3rem;
+}
+
+.card-title {
+    font-weight: 600;
+}
+
+.card-text {
+    font-size: 0.9rem;
+}
+
+/* ===============================
+   BOTONES
+================================ */
+.btn {
+    border-radius: 20px;
+}
+
+.btn-outline-light:hover {
+    background-color: #ffc107;
+    color: #000;
+}
+
+/* ===============================
+   FORMULARIOS
+================================ */
+form label {
+    font-weight: 600;
+}
+
+input, select, textarea {
+    border-radius: 10px !important;
+}
+
+input:focus, textarea:focus {
+    box-shadow: 0 0 0 0.15rem rgba(220,53,69,0.25);
+    border-color: #dc3545;
+}
+
+/* ===============================
+   LOGIN
+================================ */
+.login-card {
+    max-width: 360px;
+    margin: auto;
+    margin-top: 80px;
+}
+
+/* ===============================
+   FOOTER
+================================ */
+footer {
+    border-top: 3px solid #dc3545;
+    font-size: 0.85rem;
+}
+
+/* ===============================
+   MENSAJES
+================================ */
+.alert {
+    border-radius: 12px;
+}
+
+/* ===============================
+   RESPONSIVE
+================================ */
+@media (max-width: 768px) {
+    .card {
+        margin-bottom: 20px;
+    }
+
+    h1 {
+        font-size: 1.5rem;
+    }
+}

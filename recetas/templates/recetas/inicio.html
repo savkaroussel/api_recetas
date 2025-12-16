@@ -1,0 +1,122 @@
+{% extends "plantilla_base.html" %}
+
+{% block cabecera %}
+<br>
+<div class="row">
+  <div class="col-12 text-center">
+    <h1 class="fw-bold">Sistema de Gestión de Recetas</h1>
+    <p class="text-muted">
+      Administración de recetas del sistema
+    </p>
+  </div>
+</div>
+{% endblock %}
+
+{% block contenido %}
+
+<div class="container">
+
+  <!-- FRASE -->
+  <div class="row mb-4">
+    <figure class="text-center">
+      <blockquote class="blockquote">
+        <p class="mb-0">
+          Cocinar es un arte, y toda receta comienza con una buena idea.
+        </p>
+      </blockquote>
+      <figcaption class="blockquote-footer">
+        Anónimo · <cite>Frase gastronómica</cite>
+      </figcaption>
+    </figure>
+  </div>
+
+  <!-- FILA 1 -->
+  <div class="row justify-content-center">
+
+    <!-- RECETAS -->
+    <div class="col-md-4 d-flex justify-content-center mb-3">
+      <a class="text-decoration-none" href="/recetas/recetas/">
+        <div class="card text-center shadow-sm h-100" style="max-width: 20rem;">
+          <div class="card-header fs-1">📋</div>
+          <div class="card-body">
+            <h5 class="card-title">Recetas</h5>
+            <p class="card-text">
+              Listado y administración de recetas.
+            </p>
+          </div>
+        </div>
+      </a>
+    </div>
+
+    <!-- INGREDIENTES -->
+    <div class="col-md-4 d-flex justify-content-center mb-3">
+      <a class="text-decoration-none" href="/recetas/ingredientes/">
+        <div class="card text-center shadow-sm h-100" style="max-width: 20rem;">
+          <div class="card-header fs-1">🥕</div>
+          <div class="card-body">
+            <h5 class="card-title">Ingredientes</h5>
+            <p class="card-text">
+              Gestión de ingredientes y unidades.
+            </p>
+          </div>
+        </div>
+      </a>
+    </div>
+
+    <!-- CATEGORÍAS -->
+    <div class="col-md-4 d-flex justify-content-center mb-3">
+      <a class="text-decoration-none" href="/recetas/categorias_recetas/">
+        <div class="card text-center shadow-sm h-100" style="max-width: 20rem;">
+          <div class="card-header fs-1">🏷️</div>
+          <div class="card-body">
+            <h5 class="card-title">Categorías</h5>
+            <p class="card-text">
+              Clasificación de recetas.
+            </p>
+          </div>
+        </div>
+      </a>
+    </div>
+
+  </div>
+
+  <!-- FILA 2 -->
+  <div class="row justify-content-center mt-3">
+
+    <!-- PASOS -->
+    <div class="col-md-4 d-flex justify-content-center mb-3">
+      <a class="text-decoration-none" href="/recetas/pasos_recetas/">
+        <div class="card text-center shadow-sm h-100" style="max-width: 20rem;">
+          <div class="card-header fs-1">👨‍🍳</div>
+          <div class="card-body">
+            <h5 class="card-title">Pasos</h5>
+            <p class="card-text">
+              Pasos y orden de preparación.
+            </p>
+          </div>
+        </div>
+      </a>
+    </div>
+
+    <!-- RECETA INGREDIENTES -->
+    <div class="col-md-4 d-flex justify-content-center mb-3">
+      <a class="text-decoration-none" href="/recetas/recetas_ingredientes/">
+        <div class="card text-center shadow-sm h-100" style="max-width: 20rem;">
+          <div class="card-header fs-1">📦</div>
+          <div class="card-body">
+            <h5 class="card-title">Receta - Ingredientes</h5>
+            <p class="card-text">
+              Cantidades por receta.
+            </p>
+          </div>
+        </div>
+      </a>
+    </div>
+
+  </div>
+
+</div>
+
+{% endblock %}
+
+
